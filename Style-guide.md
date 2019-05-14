@@ -75,7 +75,11 @@ You will need to edit these files to replace:
 * src/app/components/elements/Voting.scss // Line 117
 * src/app/components/elements/Voting.scss // Line 322
 * src/app/components/elements/Voting.scss // Line 335
-### Side panel
+### Steem logo
+* src/app/components/elements/SteemLogo/styles.scss // Line 9
+### Side Panel
+* src/app/components/modules/SidePanel/styles.scss // Line 31
+* src/app/components/modules/SidePanel/styles.scss // Line 34
 
-
+## If we missed any let us know!
 

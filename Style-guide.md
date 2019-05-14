@@ -1,4 +1,4 @@
-You must make these edits to change the colors of the site.
+## You must make these edits to change the colors of the site.
 
 ***
 

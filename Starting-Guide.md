@@ -8,29 +8,29 @@ You will need to make these required changes for your website.
 
 **App configuration file: src/app/client-config.json**
 
-* export const APP_NAME = 'WeedCash';
+* export const APP_NAME = 'RocketX';
 
-* export const APP_NAME_LATIN = 'WeedCash';
+* export const APP_NAME_LATIN = 'RocketX';
 
-* export const APP_NAME_UPPERCASE = 'WEEDCASH';
+* export const APP_NAME_UPPERCASE = 'ROCKETX';
 
-* export const APP_ICON = 'weedcash';
+* export const APP_ICON = 'rocketx';
 
 * export const APP_URL = 'https://www.weedcash.network';
 
 * export const APP_DOMAIN = 'www.weedcash.network';
 
-* export const SCOT_TAG = 'weedcash';
+* export const SCOT_TAG = 'rocketx';
 
-* export const TAG_LIST = List(['weedcash', 'weed', 'cannabis', 'psychedelic']);
+* export const TAG_LIST = List(['rocketx', 'rox', 'rockx', 'rocks']);
 
-* export const LIQUID_TOKEN = 'Weed';
+* export const LIQUID_TOKEN = 'Rox';
 
-* export const LIQUID_TOKEN_UPPERCASE = 'WEED';
+* export const LIQUID_TOKEN_UPPERCASE = 'ROX';
 
 * export const DEFAULT_LANGUAGE = 'en'; 
 
-* export const TWITTER_HANDLE = '@steemit';
+* export const TWITTER_HANDLE = '@rocketx';
 
 * export const SHARE_IMAGE = 'https://' + APP_DOMAIN + '/images/steemit-share.png'; 
     * You can find and replace here: scr/app/assets/images

@@ -16,9 +16,9 @@ You will need to make these required changes for your website.
 
 * export const APP_ICON = 'rocketx';
 
-* export const APP_URL = 'https://www.weedcash.network';
+* export const APP_URL = 'https://www.rocketx.com';
 
-* export const APP_DOMAIN = 'www.weedcash.network';
+* export const APP_DOMAIN = 'www.rocketx.com';
 
 * export const SCOT_TAG = 'rocketx';
 

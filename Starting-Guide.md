@@ -39,6 +39,6 @@ You will need to make these required changes for your website.
     * You can find and replace here: scr/app/assets/images
 
 * export const SITE_DESCRIPTION =
-    * 'Weedcash is a social media platform where everyone gets paid for ' +
-    * 'creating and curating content. It leverages a robust digital points system, called WEED, that ' +
+    * 'Rocketx is a social media platform where everyone gets paid for ' +
+    * 'creating and curating content. It leverages a robust digital points system, called ROX, that ' +
     * 'supports real value for digital rewards through market price discovery and liquidity';

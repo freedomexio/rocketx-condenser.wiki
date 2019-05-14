@@ -3,7 +3,7 @@ You must make these edits to change the colors of the site.
 
 ***
 
-### Configuring files (Easy method)
+## Configuring files (Easy method)
 src/app/assets/stylesheets/_variables.scss
 
 You can edit these directly to any color you want.
@@ -15,9 +15,13 @@ You can edit these directly to any color you want.
 
 ***
 
-## Or you can make your own
+## Or you can make your own (Harder Method)
 You will need to edit these files to replace: 
 * $color-teal, $color-teal-light, $color-teal-dark and $color-text-teal
+
+> Fastest way to find and change these is to find and replace using an IDE. 
+
+> Just make sure not to replace the stuff in src/app/assets/stylesheets/_variables.scss
 
 ### Header
 * src/app/components/modules/MiniHeader.scss // Line 7
@@ -34,9 +38,45 @@ You will need to edit these files to replace:
 * src/app/components/App.scss // Line 143
 * src/app/components/App.scss // Line 152
 ### Foundation
-* src/app/assets/stylesheets // Line 20
-* src/app/assets/stylesheets // Line 117
-* src/app/assets/stylesheets // Line 138
+* src/app/assets/stylesheets/foundation-overrides.scss // Line 20
+* src/app/assets/stylesheets/foundation-overrides.scss // Line 117
+* src/app/assets/stylesheets/foundation-overrides.scss // Line 138
+### Themes
+* src/app/assets/stylesheets/_themes.scss // Line 37
+* src/app/assets/stylesheets/_themes.scss // Line 38
+* src/app/assets/stylesheets/_themes.scss // Line 54
+* src/app/assets/stylesheets/_themes.scss // Line 60
+* src/app/assets/stylesheets/_themes.scss // Line 62
+* src/app/assets/stylesheets/_themes.scss // Line 64
+* src/app/assets/stylesheets/_themes.scss // Line 72
+* src/app/assets/stylesheets/_themes.scss // Line 73
+* src/app/assets/stylesheets/_themes.scss // Line 89
+* src/app/assets/stylesheets/_themes.scss // Line 94
+* src/app/assets/stylesheets/_themes.scss // Line 95
+* src/app/assets/stylesheets/_themes.scss // Line 97
+* src/app/assets/stylesheets/_themes.scss // Line 99
+* src/app/assets/stylesheets/_themes.scss // Line 103
+* src/app/assets/stylesheets/_themes.scss // Line 275
+* src/app/assets/stylesheets/_themes.scss // Line 278
+* src/app/assets/stylesheets/_themes.scss // Line 285
+* src/app/assets/stylesheets/_themes.scss // Line 326
+* src/app/assets/stylesheets/_themes.scss // Line 327
+* src/app/assets/stylesheets/_themes.scss // Line 328
+### Sort Orders
+* src/app/components/elements/SortOrder/styles.scss // Line 18
+* src/app/components/elements/SortOrder/styles.scss // Line 20
+* src/app/components/elements/SortOrder/styles.scss // Line 24
+* src/app/components/elements/SortOrder/styles.scss // Line 26
+### Reblog
+* src/app/components/elements/Reblog.scss // Line 20
+### Loading Indicator
+* src/app/components/elements/LoadingIndicator.scss // Line 141
+* src/app/components/elements/LoadingIndicator.scss // Line 151
+### Voting
+* src/app/components/elements/Voting.scss // Line 117
+* src/app/components/elements/Voting.scss // Line 322
+* src/app/components/elements/Voting.scss // Line 335
+### Side panel
 
 
 

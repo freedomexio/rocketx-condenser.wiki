@@ -2,7 +2,8 @@
 
 ### 1. What is it?
 
-Rocketx is an opensource alter version of steemit.com's condenser.
+Rocketx is an opensource alter version of steemit.com's condenser. 
+You have [@eonwarped](https://steemit.com/@eonwarped) to reposnding to our bounty request.
 
 ### 2. How does it work?
 

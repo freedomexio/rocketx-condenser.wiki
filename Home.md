@@ -4,7 +4,7 @@
 
 Rocketx is an opensource alter version of steemit.com's condenser.
  
-[@Eonwarped](https://steemit.com/@eonwarped) is to thank for the development.
+You can thank [@Eonwarped](https://steemit.com/@eonwarped) for the development of rocketx.
 
 ### 2. How does it work?
 

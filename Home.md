@@ -15,4 +15,5 @@ RocketX works Just like the normal Steemit condenser although some alterations h
 
 This project is in its early stage so many new features to come.
 
-* implement the market that was removed in the original condenser
+* Implement the market that was removed in the original condenser.
+* Fully working wallet page so you don't have to leave the site.

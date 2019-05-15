@@ -1,6 +1,6 @@
 # RocketX condenser
 
-![](https://i.imgur.com/OMBW25H.png)
+![](https://i.imgur.com/MxrXqDy.png)
 
 ### 1. What is it?
 

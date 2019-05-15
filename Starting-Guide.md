@@ -6,7 +6,7 @@ You will need to make these required changes for your website.
 ***
 
 
-## App configuration file: src/app/client-config.json
+## App configuration file: src/app/client_config.json
 
 * export const APP_NAME = 'RocketX';
 

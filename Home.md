@@ -1,5 +1,7 @@
 # RocketX condenser
 
+![](https://i.imgur.com/OMBW25H.png)
+
 ### 1. What is it?
 
 Rocketx is an opensource alter version of steemit.com's condenser.

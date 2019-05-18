@@ -28,6 +28,8 @@ You will need to make these required changes for your website.
 
 * export const LIQUID_TOKEN_UPPERCASE = 'ROX';
 
+* export const SCOT_DENOM = 100000000;
+
 * export const DEFAULT_LANGUAGE = 'en'; 
 
 * export const TWITTER_HANDLE = '@rocketx';

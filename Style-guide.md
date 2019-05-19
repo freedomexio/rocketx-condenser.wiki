@@ -1,21 +1,32 @@
 ## You must make these edits to change the colors of the site.
 
 ***
+# Configuring files (Easy method)
 
-## Configuring files (Easy method)
-src/app/assets/stylesheets/_variables.scss
+### Change favicons with your own
+* src/app/assets/images/favicons
 
-You can edit these directly to any color you want.
+### Edit manifest to reflect changes
+* src/app/assets/static/manifest.json
 
-* $color-teal: #59ED3A;
-* $color-teal-light: #59ED3A;
-* $color-teal-dark: #59ED3A;
-* $color-text-teal: #59ED3A;
+### Edit colors with the ones you want
+* src/app/assets/stylesheets/_variables.scss
+  * $color-teal: #59ED3A;
+  * $color-teal-light: #59ED3A;
+  * $color-teal-dark: #59ED3A;
+  * $color-text-teal: #59ED3A;
 
 ***
 
-## Or you can make your own (Harder Method)
-You will need to edit these files to replace: 
+# Configuring files (Harder Method)
+
+### Change favicons with your own
+* src/app/assets/images/favicons
+
+### Edit manifest to reflect changes
+* src/app/assets/static/manifest.json
+
+### Edit the colors with the ones you want
 * $color-teal, $color-teal-light, $color-teal-dark and $color-text-teal
 
 > Fastest way to find and change these is to find and replace using an IDE. 
